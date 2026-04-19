@@ -1,59 +1,61 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from '../views/HomeView.vue'
+import HomeView from '@/views/Homeview.vue'
 import LoginView from '@/views/LoginView.vue'
-import NoteList from '@/views/note/NoteList.vue'
 import RegisterView from '@/views/RegisterView.vue'
-import UserList from '@/views/user/UserList.vue'
-import UserNote from '@/views/user/UserNote.vue'
+
+import DiplomadoList from '@/views/diplomado/DiplomadoList.vue'
+import ModuloList from '@/views/modulo/ModuloList.vue'
+
 import { isLogin } from '@/services/authService';
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
+
     {
       path: '/',
       name: 'home',
       component: HomeView,
     },
+
     {
       path: '/about',
       name: 'about',
-      // route level code-splitting
-      // this generates a separate chunk (About.[hash].js) for this route
-      // which is lazy-loaded when the route is visited.
       component: () => import('../views/AboutView.vue'),
     },
+
     {
       path: '/register',
       name: 'register',
       component: RegisterView,
     },
+
     {
       path: '/login',
       name: 'login',
       component: LoginView,
     },
+
+    //  DIPLOMADOS
     {
-      path: '/usuarios',
-      name: 'usuarios',
-      component: UserList,
+      path: '/diplomados',
+      name: 'diplomados',
+      component: DiplomadoList,
       meta: { requiresAuth: true },
     },
+
+    //  MODULOS POR DIPLOMADO
     {
-      path: '/usuario/:id/notes',
-      name: 'usuarioNote',
-      component: UserNote,
+      path: '/diplomados/:id/modulos',
+      name: 'diplomadoModulos',
+      component: ModuloList,
       props: true,
       meta: { requiresAuth: true },
-    },
-    {
-      path: '/notes',
-      name: 'notes',
-      component: NoteList,
-      meta: { requiresAuth: true },
-    },
+    }
+
   ],
 });
+
 
 router.beforeEach((to, from, next) => {
   if (to.path === '/login' && isLogin()) {
@@ -65,4 +67,4 @@ router.beforeEach((to, from, next) => {
   }
 });
 
-export default router
+export default router;

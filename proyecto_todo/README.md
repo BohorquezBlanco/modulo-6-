@@ -107,9 +107,8 @@ npm install -g json-server-auth@2.1.0
 ### ▶️ Ejecutar backend
 
 ```
-json-server-auth db.json --port 3000 -r routes.json
-```
 
+npx json-server-auth db.json --port 3000 -r routes.json
 ---
 
 

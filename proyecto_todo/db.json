@@ -1,42 +1,168 @@
 {
-  "users": [
+  "diplomados": [
     {
-      "email": "sergio@email.com",
-      "password": "$2a$10$g2Jxbmg5TDUVZp.8timXSOYZil6YMGhqxserGdVzHJKZUyNe5Wqhu",
-      "name": "sergio",
-      "id": 1
+      "id": 1,
+      "nombre": "Diplomado en Desarrollo Fullstack JavaScript",
+      "descripcion": "Formación completa en frontend y backend con tecnologías modernas",
+      "fechaInicio": "2026-01-10"
     },
     {
-      "email": "pedro@email.com",
-      "password": "$2a$10$KU8Wkv6rECyNMgbbCGuTH.CylfkmA/oGOd8RZRxoa.UclaKGMCTAO",
-      "name": "pedro arze",
-      "id": 2
+      "id": 2,
+      "nombre": "Diplomado en Derecho Constitucional",
+      "descripcion": "Análisis de la Constitución y derechos fundamentales",
+      "fechaInicio": "2026-03-04"
+    },
+    {
+      "id": 3,
+      "nombre": "Diplomado en Marketing Digital",
+      "descripcion": "Estrategias digitales, redes sociales y publicidad online",
+      "fechaInicio": "2026-02-15"
+    },
+    {
+      "id": 4,
+      "nombre": "Diplomado en Administración de Empresas",
+      "descripcion": "Gestión empresarial, finanzas y liderazgo organizacional",
+      "fechaInicio": "2026-04-01"
+    },
+    {
+      "id": 5,
+      "nombre": "Diplomado en Ciencia de Datos",
+      "descripcion": "Análisis de datos, estadística y machine learning",
+      "fechaInicio": "2026-05-20"
+    },
+    {
+      "id": 6,
+      "nombre": "Diplomado en Seguridad Informática",
+      "descripcion": "Ciberseguridad, hacking ético y protección de sistemas",
+      "fechaInicio": "2026-06-10"
+    },
+    {
+      "id": 7,
+      "nombre": "Diplomado en Educación y Docencia",
+      "descripcion": "Metodologías de enseñanza y planificación educativa",
+      "fechaInicio": "2026-07-05"
+    },
+    {
+      "id": 8,
+      "nombre": "Diplomado en Gestión Pública",
+      "descripcion": "Administración del estado y políticas públicas",
+      "fechaInicio": "2026-08-12"
     }
   ],
-  "notes": [
+
+  "modulos": [
     {
-      "userId": 1,
-      "title": "nota 1",
-      "content": "contenido nota 1",
-      "completed": true,
-      "createdAt": "2026-04-02",
-      "id": 1
+      "id": 1,
+      "nombre": "Introducción a JavaScript",
+      "diplomadoId": 1
     },
     {
-      "userId": 1,
-      "title": "titulo 2",
-      "content": "contenido titulo 2",
-      "completed": true,
-      "createdAt": "2026-04-02",
-      "id": 2
+      "id": 2,
+      "nombre": "Vue.js y Frontend Moderno",
+      "diplomadoId": 1
     },
     {
-      "userId": 2,
-      "title": "nota de pedro",
-      "content": "contenido de pedro",
-      "completed": false,
-      "createdAt": "2026-04-03",
-      "id": 3
+      "id": 3,
+      "nombre": "Node.js y APIs REST",
+      "diplomadoId": 1
+    },
+
+    {
+      "id": 4,
+      "nombre": "Derechos Fundamentales",
+      "diplomadoId": 2
+    },
+    {
+      "id": 5,
+      "nombre": "Control de Convencionalidad",
+      "diplomadoId": 2
+    },
+
+    {
+      "id": 6,
+      "nombre": "SEO y Marketing en Google",
+      "diplomadoId": 3
+    },
+    {
+      "id": 7,
+      "nombre": "Redes Sociales y Contenido",
+      "diplomadoId": 3
+    },
+
+    {
+      "id": 8,
+      "nombre": "Gestión Empresarial",
+      "diplomadoId": 4
+    },
+    {
+      "id": 9,
+      "nombre": "Liderazgo Organizacional",
+      "diplomadoId": 4
+    },
+
+    {
+      "id": 10,
+      "nombre": "Introducción a Python para Datos",
+      "diplomadoId": 5
+    },
+    {
+      "id": 11,
+      "nombre": "Machine Learning Básico",
+      "diplomadoId": 5
+    },
+
+    {
+      "id": 12,
+      "nombre": "Seguridad en Redes",
+      "diplomadoId": 6
+    },
+    {
+      "id": 13,
+      "nombre": "Hacking Ético",
+      "diplomadoId": 6
+    },
+
+    {
+      "id": 14,
+      "nombre": "Metodología de Enseñanza",
+      "diplomadoId": 7
+    },
+    {
+      "id": 15,
+      "nombre": "Diseño de Planes Educativos",
+      "diplomadoId": 7
+    },
+
+    {
+      "id": 16,
+      "nombre": "Administración Pública",
+      "diplomadoId": 8
+    },
+    {
+      "id": 17,
+      "nombre": "Políticas Públicas",
+      "diplomadoId": 8
+    }
+  ],
+
+  "users": [
+    {
+      "id": 1,
+      "name": "Sergio",
+      "email": "sergio@email.com",
+      "password": "encrypted"
+    },
+    {
+      "id": 2,
+      "name": "Pedro Arze",
+      "email": "pedro@email.com",
+      "password": "encrypted"
+    },
+    {
+      "id": 3,
+      "name": "Administrador",
+      "email": "admin@email.com",
+      "password": "encrypted"
     }
   ]
 }

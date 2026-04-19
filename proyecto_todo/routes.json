@@ -1,3 +1,4 @@
 {
-    "/notes*": "/600/notes$1"
+  "/users/*": "/users/$1",
+  "/posts/*": "/posts/$1"
 }
